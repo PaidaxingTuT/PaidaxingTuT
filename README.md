@@ -28,4 +28,4 @@ Love [AmaneKanata](https://kanata.pdxstudio.top/) from 2021
 
 </div>
 
-<pre align="center"><code>Agent.Make(ideas, real) // 让想法成为现实</code></pre>
+<pre><div align="center"><code>Agent.Make(ideas, real) // 让想法成为现实</code></div></pre>
