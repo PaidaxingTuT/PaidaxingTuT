@@ -2,79 +2,30 @@
 
 [![header](https://capsule-render.vercel.app/api?type=Waving&color=timeGradient&height=200&animation=fadeIn&section=header&text=PaidaxingTuT&fontSize=50)](https://github.com/PaidaxingTuT)
 
-<!-- Profile View 访客数 -->
-<img alt="Profile View" src="https://komarev.com/ghpvc/?username=PaidaxingTuT&style=flat-square"/>
-
-<a href="https://wakatime.com/@1bbf0cea-16ae-4ace-80e3-a18dc4920518">
-<img alt="Total time coded" src="https://wakatime.com/badge/user/1bbf0cea-16ae-4ace-80e3-a18dc4920518.svg?style=flat-square"/>
-</a>
+![主页访问次数](https://komarev.com/ghpvc/?username=PaidaxingTuT&style=flat-square) [![累计编码时长](https://wakatime.com/badge/user/1bbf0cea-16ae-4ace-80e3-a18dc4920518.svg?style=flat-square)](https://wakatime.com/@1bbf0cea-16ae-4ace-80e3-a18dc4920518)
 
 </div>
 
+## Hi There 👋 这里是派大星
 
-## 👋 Hi, 这里是派大星
+一名热爱折腾的开发者，专注于 **Agent 应用开发** 与 **AI 全栈开发**。
 
-一名热爱折腾的开发者，目前专注于：
+喜欢折腾开源工具，也热衷于为开源社区贡献代码。
 
-- 后端开发
-- Go 工程实践
-- AI Agent 与 LLM 应用探索
+Love [AmaneKanata](https://kanata.pdxstudio.top/) from 2021
 
+## Develop
 
----
-
-## 关于我
-
--  聊城大学在读学生 / 开发者
--  **派大星工作室创建者**
--  专注于工程落地与业务逻辑设计
--  正在探索 AI Agent、LLM 应用以及智能化开发
-
-
----
-
-## 技术栈 & 工具
-
-### 后端开发
-
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Gin](https://img.shields.io/badge/-Gin-008ECF?style=flat-square&logo=go&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-
-### 开发工具
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/-ChatGPT-10A37F?style=flat-square&logo=openaigym&logoColor=white)
-![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
----
+<p align="center">
+<img src="https://skillicons.dev/icons?i=py,go,github" height="48" alt="Python, Go, GitHub" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=chatgpt,claudeai,gemini" height="48" alt="ChatGPT, Claude, Gemini" />
+</p>
 
 ## 联系我
 
 <div align="center">
 
- **Email:** [paidaxing_tut@outlook.com](mailto:paidaxing_tut@outlook.com)
-
- **Website:** [www.pdxstudio.top](https://www.pdxstudio.top/)
+[![派大星工作室](https://img.shields.io/badge/%E6%B4%BE%E5%A4%A7%E6%98%9F%E5%B7%A5%E4%BD%9C%E5%AE%A4-0369A1?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPiA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4gPHBhdGggZD0iTTEyIDJhMTQuNSAxNC41IDAgMCAwIDAgMjAgMTQuNSAxNC41IDAgMCAwIDAtMjAiIC8%2BIDxwYXRoIGQ9Ik0yIDEyaDIwIiAvPiA8L3N2Zz4g)](https://www.pdxstudio.top/) [![mail@pdxstudio.top](https://img.shields.io/badge/mail%40pdxstudio.top-334155?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPiA8cGF0aCBkPSJtMjIgNy04Ljk5MSA1LjcyN2EyIDIgMCAwIDEtMi4wMDkgMEwyIDciIC8%2BIDxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiIC8%2BIDwvc3ZnPiA%3D)](mailto:mail@pdxstudio.top)
 
 </div>
 
-
----
-
-<div align="center">
-
-<pre><code>Agent.Make(ideas,real)</code></pre>
-
-Designed with ❤️ by [派大星](https://github.com/PaidaxingTuT)
-
-</div>
+<pre align="center"><code>Agent.Make(ideas, real) // 让想法成为现实</code></pre>
